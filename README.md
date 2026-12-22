@@ -1,62 +1,97 @@
-# Laptop Bazar — Website
+<div align="center">
 
-Official website for **Laptop Bazar**, a brand of **Cyber Peripherals Pvt. Ltd.** — IT hardware retail and distribution in Maharashtra since 1992.
+<img src="docs/assets/hero.svg" alt="Laptop Bazar: website for an IT hardware retailer in Maharashtra since 1992" width="100%"/>
 
-## What's on the site
+<br/>
 
-- **Hero:** tagline, key stats, regional distributor brands, quick CTAs and a live "Open now / Closed" status (IST)
-- **Store locator:** every store, branch and the head office, filterable by city and brand, with tap-to-call and Google Maps directions
-- **Products:** all product categories, including MAXHUB business and education tech
-- **Brands:** regional distributor brands plus the wider portfolio
-- **Services:** sales, specialised hardware, repairs, AMC, installation and networking
-- **B2B solutions:** who we serve, plus a direct B2B enquiry option
-- **About:** company story, success stories and achievements, and a year-by-year journey
-- **Why choose Laptop Bazar, Mission & Vision, Core Values**
-- **Contact:** phone, WhatsApp, email, Instagram, head office and branch addresses
-- **Enquiry form:** business and personal enquiries are sent straight to WhatsApp (email via Web3Forms is optional)
-- Responsive across mobile, tablet and desktop, with SEO meta and LocalBusiness structured data
+![Client](https://img.shields.io/badge/client-Cyber%20Peripherals%20Pvt.%20Ltd.-0C1A44?style=for-the-badge)
+![Since](https://img.shields.io/badge/in%20business-since%201992-F26A21?style=for-the-badge)
 
-## Project structure
+![HTML](https://img.shields.io/badge/HTML%20%C2%B7%20CSS%20%C2%B7%20JS-one%20file-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-none-2E9E6B?style=flat-square)
 
-```
-index.html          ← the built, self-contained site (deploy this file)
-src/
-  body.html         ← page markup
-  style.css         ← styles
-  app.js            ← store data, filters, form logic, settings
-  sprite.html       ← SVG icon set
-  build.py          ← builds index.html from the files above
-  assets/
-    laptop-bazar-logo.png
-    logos/*.webp    ← brand logos
-```
+**[The brief](#01--the-brief)** ·
+**[The site](#02--the-site)** ·
+**[What it does](#03--what-it-does)** ·
+**[Edit it](#04--edit-it)** ·
+**[Put it online](#05--put-it-online)**
 
-## Editing
-
-| To change… | Edit |
-|---|---|
-| Store list, addresses, phone numbers | `STORES` array at the top of `src/app.js` |
-| WhatsApp number, enquiry email, Web3Forms key | `SETTINGS` at the top of `src/app.js` |
-| Store opening hours | `HOURS` in `src/app.js` |
-| Text and sections | `src/body.html` |
-| Colours, fonts, layout | `src/style.css` |
-
-Then rebuild:
-
-```bash
-cd src
-python build.py      # writes ../index.html
-```
-
-## Deploy
-
-`index.html` is a single file with all CSS, JS and images inlined. Upload it to any static host. On Netlify: **Add new site → Deploy manually**, then drag in the file (or connect this repo; no build command is needed and the publish directory is the repo root).
-
-## Receiving enquiries by email (optional)
-
-1. Create a free access key at [web3forms.com](https://web3forms.com) using the enquiry email address.
-2. Paste it into `SETTINGS.web3formsKey` in `src/app.js` and rebuild.
+</div>
 
 ---
 
-Brand names and logos are trademarks of their respective owners.
+> The website for **Laptop Bazar**, a brand of **Cyber Peripherals Pvt. Ltd.**, an IT retailer and distributor with 15 stores and 5 branches across Maharashtra.
+
+---
+
+## 01 · The brief
+
+People looking for a laptop shop want three things: which store is near me, is it open, and can I talk to someone. Businesses want one more: can you supply us. The site answers all four on one page and hands every enquiry to **WhatsApp**, where the team already works.
+
+<div align="center">
+<img src="docs/assets/enquiry.svg" alt="Pick a city or brand, check if it is open, call or navigate, or send an enquiry straight to WhatsApp" width="100%"/>
+</div>
+
+## 02 · The site
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/top.webp" alt="Home: Technology, Trust and Growth"/><br/><sub><b>First screen.</b> Who they are, the brands they carry, and whether they're open right now.</sub></td>
+<td width="50%"><img src="docs/screenshots/stores.webp" alt="Store locator with city and brand filters"/><br/><sub><b>Store locator.</b> Filter by city or brand, tap to call, or get directions.</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/products.webp" alt="Product categories"/><br/><sub><b>Products.</b> From a student's first laptop to interactive classroom panels.</sub></td>
+<td width="50%"><img src="docs/screenshots/b2b.webp" alt="Technology solutions for businesses"/><br/><sub><b>For business.</b> Who they supply and what they handle, with its own enquiry route.</sub></td>
+</tr>
+</table>
+
+<div align="center">
+<img src="docs/screenshots/mobile.webp" alt="Laptop Bazar on a phone" width="28%"/>
+<br/><sub>The same page on a phone.</sub>
+</div>
+
+## 03 · What it does
+
+| | |
+|---|---|
+| **Open now** | A live open or closed status, worked out in Indian time |
+| **Store locator** | Every store, branch and the head office, with tap-to-call and Google Maps |
+| **Products and brands** | All categories, including MAXHUB education and business screens, plus the brands they distribute |
+| **Services** | Sales, repairs, annual maintenance, installation and networking |
+| **Company story** | Milestones by year, values, and why customers stay |
+| **Enquiry form** | Personal or business. Opens WhatsApp with the message written; email is optional |
+| **Found on Google** | Page details and LocalBusiness data for search engines |
+
+## 04 · Edit it
+
+| To change | Edit |
+|---|---|
+| Stores, addresses, phone numbers | The `STORES` list |
+| WhatsApp number, enquiry email | `SETTINGS` |
+| Opening hours | `HOURS` |
+| Text and sections | The page itself: search for the words you want to change |
+
+Everything is in [`index.html`](index.html). Open it in a code editor, search for the name in the table, change it and save.
+
+> The page was put together from separate source files (`src/`), which are not in this repo. If you rebuild from those, redo any edits made here.
+
+**Enquiries by email too (optional).** Get a free key from [web3forms.com](https://web3forms.com), paste it into `SETTINGS.web3formsKey`.
+
+## 05 · Put it online
+
+`index.html` holds everything: styles, scripts and images. Upload that one file to any host. On Netlify, connect this repo with no build command and publish the repo root.
+
+## Repository map
+
+```
+laptop-bazar-website/
+├── index.html        the whole site: styles, scripts, logos and all
+└── docs/             README images
+```
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://www.omkarpatil.in">Omkar Patil</a> · <a href="https://www.linkedin.com/in/omkar-patil-757ab3194/">LinkedIn</a></sub>
+<br/><sub>Brand names and logos belong to their owners.</sub>
+</div>
